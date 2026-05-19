@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "583676084690",
+    "project_id": "biometric-attendance-ce757",
+    "storage_bucket": "biometric-attendance-ce757.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:583676084690:android:74d4da49d1164b364c480b",
+        "android_client_info": {
+          "package_name": "com.example.biometric_attendance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBvW0JxPhkwCr9dVANp_cZh5jDHIND5iDY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:583676084690:android:636a3a75cba94c574c480b",
+        "android_client_info": {
+          "package_name": "com.example.contactless_attendance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBvW0JxPhkwCr9dVANp_cZh5jDHIND5iDY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
